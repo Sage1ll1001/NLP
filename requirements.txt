@@ -1,0 +1,16 @@
+nltk
+spacy
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+scipy
+gensim
+torch
+transformers
+datasets
+accelerate
+emoji
+psutil
+streamlit

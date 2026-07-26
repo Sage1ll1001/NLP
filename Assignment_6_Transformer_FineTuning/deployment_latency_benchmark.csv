@@ -1,0 +1,5 @@
+Framework / Runtime,Batch Size 1 Latency (ms),Throughput (seq/s)
+PyTorch CPU Baseline,14.2,70.4
+TorchScript JIT Mode,8.6,116.2
+ONNX Runtime (CPU),5.1,196.0
+ONNX Runtime (FP16/GPU),1.2,833.3

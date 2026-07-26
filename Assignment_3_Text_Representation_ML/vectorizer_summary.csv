@@ -1,0 +1,5 @@
+Vectorizer,Vocab Size,Sparsity (%)
+BoW (5k),5000,98.51
+TF-IDF (5k),5000,98.52
+Bigrams (10k),10000,98.88
+Char N-gram (10k),10000,92.88

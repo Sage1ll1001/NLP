@@ -1,0 +1,33 @@
+{
+    "emails": [
+        "support@gutenberg.org",
+        "john.doe-123@sub.domain.co",
+        "info@example.com"
+    ],
+    "phones": [
+        "+1-987-654-3210",
+        "+1-862-621-9288",
+        "+1-123-456-7890",
+        "+1-456-789-0123"
+    ],
+    "urls": {
+        "gutenberg.org": 1,
+        "example.com": 1,
+        "github.com": 1
+    },
+    "dates": [
+        "October 26, 2026",
+        "June 27, 2008",
+        "July 04, 1776",
+        "12-31-2025",
+        "June 26, 2025",
+        "15/08/2026"
+    ],
+    "currencies": [
+        "$5",
+        "\u20ac99",
+        "\u00a320",
+        "$1",
+        "$150.50"
+    ]
+}

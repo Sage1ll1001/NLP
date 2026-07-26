@@ -1,0 +1,4 @@
+App,File,Models,Status
+Track 1: Sentiment Dashboard,track_1_sentiment_dashboard.py,LR + BiLSTM + Transformer,Ready
+Track 2: Resume Parser,track_2_resume_parser.py,LR Classifier + spaCy NER,Ready
+Track 3: Content Moderation,track_3_content_moderation.py,Multi-label Transformer,Ready

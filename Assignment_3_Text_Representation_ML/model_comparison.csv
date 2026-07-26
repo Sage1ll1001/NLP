@@ -1,0 +1,8 @@
+Model,Accuracy,F1 (macro),Precision,Recall
+naive_bayes,0.958,0.958,0.9585,0.958
+logistic_regression,0.9118,0.9118,0.912,0.9118
+svm,0.9118,0.9118,0.912,0.9118
+random_forest,0.916,0.9158,0.9202,0.916
+gradient_boosting,0.8613,0.8613,0.8614,0.8613
+knn,0.5042,0.4939,0.5046,0.5042
+lr_feature_engineering,0.8992,0.8988,0.9048,0.8992

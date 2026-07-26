@@ -1,0 +1,11 @@
+Model,Task,Accuracy,Precision,Recall,F1-Score
+Naive Bayes,Sentiment,1.0,1.0,1.0,1.0
+Logistic Regression,Sentiment,1.0,1.0,1.0,1.0
+LinearSVC,Sentiment,1.0,1.0,1.0,1.0
+LR Resume Classifier,Resume Category,1.0,1.0,1.0,1.0
+LR_toxic,Moderation,1.0,0.0,0.0,1.0
+LR_severe_toxic,Moderation,0.7867,0.0,0.0,0.5
+LR_obscene,Moderation,0.84,0.0,0.0,0.6667
+LR_threat,Moderation,0.74,0.0,0.0,0.3158
+LR_insult,Moderation,1.0,0.0,0.0,1.0
+LR_identity_hate,Moderation,0.7867,0.0,0.0,0.5

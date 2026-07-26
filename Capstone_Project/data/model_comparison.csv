@@ -1,0 +1,4 @@
+Model,Type,Accuracy,F1-Score
+Naive Bayes (TF-IDF),Baseline,1.0,1.0
+BiLSTM,Deep Learning,1.0,1.0
+Transformer (BERT-style),Deep Learning,1.0,1.0

@@ -1,0 +1,7 @@
+Experiment,Architecture,Vector Size,Window,Vocab Size,Top Similar to Target
+Skip-gram 50d,Skip-gram,50,5,9106,"shuttle:0.87, station:0.87, design:0.84"
+Skip-gram 100d,Skip-gram,100,5,9106,"shuttle:0.86, station:0.86, design:0.83"
+Skip-gram 200d,Skip-gram,200,5,9106,"station:0.89, shuttle:0.88, design:0.84"
+CBOW 100d,CBOW,100,5,9106,"security:0.97, research:0.95, national:0.94"
+Skip-gram window=2,Skip-gram,100,2,9106,"design:0.89, station:0.87, research:0.87"
+Skip-gram window=10,Skip-gram,100,10,9106,"station:0.87, shuttle:0.87, design:0.81"

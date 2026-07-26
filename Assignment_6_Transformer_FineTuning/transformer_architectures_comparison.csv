@@ -1,0 +1,5 @@
+Model,Parameters,Accuracy,F1-Score,Training Time (s),Inference Latency (ms/1k),Target Model Size
+BiLSTM Baseline (Assignment 5),299841,0.9,0.8988,33.04,150.2,1.2 MB
+BERT-base (uncased),449730,1.0,1.0,6.26,102.24,1.7 MB
+DistilBERT-base,124514,1.0,1.0,2.88,38.12,0.5 MB
+RoBERTa-base,516674,1.0,1.0,9.75,142.47,2.0 MB

@@ -1,0 +1,7 @@
+Label,Accuracy,F1
+toxic,1.0,1.0
+severe_toxic,0.8933333333333333,0.0
+obscene,0.84,0.0
+threat,0.94,0.0
+insult,1.0,1.0
+identity_hate,0.8933333333333333,0.0

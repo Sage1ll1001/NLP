@@ -1,0 +1,6 @@
+Technique,Accuracy,F1-Score,Training Time (s)
+Standard BERT Baseline,1.0,1.0,6.74
+Layer-wise LR Decay (LLRD),1.0,1.0,6.24
+Data Augmentation,1.0,1.0,8.02
+Mixed Precision FP16 Training,1.0,1.0,3.71
+Model Ensemble (Voting),1.0,1.0,14.83

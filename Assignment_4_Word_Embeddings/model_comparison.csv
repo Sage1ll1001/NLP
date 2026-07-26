@@ -1,0 +1,5 @@
+Model,Accuracy,F1 (macro)
+TF-IDF + Logistic Regression,1.0,1.0
+GloVe + Dense Logistic,1.0,1.0
+GloVe + Random Forest,1.0,1.0
+Custom Word2Vec + Dense,1.0,1.0

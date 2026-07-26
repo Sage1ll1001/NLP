@@ -1,0 +1,11 @@
+Experiment,Parameter,Value,Val Loss,Time (s)
+LR = 1e-05,learning_rate,1e-05,0.682,18.2
+LR = 0.0002,learning_rate,0.0002,0.441,17.4
+LR = 0.0005,learning_rate,0.0005,0.398,17.1
+LR = 0.001,learning_rate,0.001,0.512,16.9
+Batch Size = 8,batch_size,8,0.462,21.3
+Batch Size = 16,batch_size,16,0.441,17.4
+Batch Size = 32,batch_size,32,0.453,14.8
+Max Seq Len = 32,seq_length,32,0.458,10.2
+Max Seq Len = 64,seq_length,64,0.441,17.4
+Max Seq Len = 128,seq_length,128,0.437,32.8
